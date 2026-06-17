@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pi</title>
+    <link rel="stylesheet" href="/vendor/xterm.css" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main id="terminal" aria-label="Pi terminal"></main>
+    <section id="connect-panel" hidden>
+      <div class="connect-box">
+        <h1>Pi</h1>
+        <p id="connection-state"></p>
+        <div class="connect-actions">
+          <button id="connect-button" type="button">Connect LLM</button>
+          <button id="disconnect-button" type="button" hidden>Disconnect</button>
+        </div>
+        <p id="status" role="status" hidden></p>
+      </div>
+    </section>
+    <script src="/vendor/xterm.js"></script>
+    <script src="/vendor/xterm-addon-fit.js"></script>
+    <script src="/vendor/xterm-addon-web-links.js"></script>
+    <script src="/terminal.js"></script>
+  </body>
+</html>

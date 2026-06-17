@@ -1,0 +1,22 @@
+{
+  "name": "sandstorm-pi-web",
+  "version": "0.1.0",
+  "description": "Sandstorm app exposing the Pi coding agent through a fullscreen xterm.js web terminal.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:assets": "mkdir -p public/vendor && cp node_modules/@xterm/xterm/css/xterm.css public/vendor/xterm.css && cp node_modules/@xterm/xterm/lib/xterm.js public/vendor/xterm.js && cp node_modules/@xterm/addon-fit/lib/addon-fit.js public/vendor/xterm-addon-fit.js && cp node_modules/@xterm/addon-web-links/lib/addon-web-links.js public/vendor/xterm-addon-web-links.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.68.1",
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/addon-web-links": "^0.11.0",
+    "@xterm/xterm": "^5.5.0",
+    "express": "^5.1.0",
+    "ws": "^8.18.0"
+  }
+}
